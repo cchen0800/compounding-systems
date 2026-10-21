@@ -67,13 +67,15 @@ Use the plain meaning in every notes file.
 proposal/            Chris's original proposal (frozen)
 review/              the umbrella critique of the whole proposal
 shared/              what every paper uses: the cost equation and the measures
+explore/             first looks at real data: scripts and a short note per look
+data/                raw and interim data (git ignores it; scripts rebuild it)
 micro/1-when-to-code/
 micro/2-discovery/
 micro/3-who-builds/
 macro/1-compounding/
 macro/2-threshold/
 ```
-Stack: Markdown now. The simulations will be Python; each paper chooses its version and libraries in its step 6.
+Stack: Markdown, plus Python 3.13 in `.venv` (duckdb, pandas) for data looks. Run scripts from the repo root with `.venv/bin/python -I`. Each paper chooses its simulation libraries in its step 6.
 
 ## Context graph
 

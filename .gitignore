@@ -39,3 +39,6 @@ sim/runs/
 # junk
 .DS_Store
 *.log
+
+# research data (raw pulls stay local)
+data/
