@@ -132,7 +132,7 @@ Discovery and the build-up claim become later sections, or a second paper.
 - **Conditions, not yes or no.** It asks where the effect appears, disappears or reverses.
 
 ## 8. A sharper version: three claims that can each fail
-The live list of claims, including Chris's claim D, is in `hypotheses.md`. This section is the version from 2026-10-21.
+On 2026-10-21 Chris split the thesis into five papers, and each claim now lives in its paper's README: A is Micro 2, B is Micro 1, C is Macro 1, and Chris's claim D became Micro 3 and Macro 2. This section is the version from before the split.
 
 - **Claim A (discovery):** running real work through an agent with an SME before writing code cuts rework by more than the discovery costs. *Wrong if* the saved rework is smaller than the discovery cost, measured against "code first, with AI".
 - **Claim B (when to code):** a stated rule for turning agent steps into code costs less in total than "always code" and "never code", across a stated range of change rates and volumes. *Wrong if* a simple rule matches or beats it across most of that range.
@@ -141,10 +141,10 @@ The live list of claims, including Chris's claim D, is in `hypotheses.md`. This 
 Each claim can fail alone. The paper still has a result if A fails and B holds.
 
 ## Decisions for Chris
-1. **Split the word.** "Compounding" means the result only: the cost of the next change falls. Yes or no?
+1. **Split the word.** "Compounding" means the result only: the cost of the next change falls. Yes or no? **Applied in the split, 2026-10-21:** Macro 1 tests it as a result. Chris can still reverse it.
 2. **Add the strong rival.** "Code first, with AI" becomes the main baseline. **Answered yes, 2026-10-21:** Chris's claim D uses an AI-assisted dev team as the rival.
-3. **Narrow the first paper.** Center it on Claim B and move topic 7 (the service model) out. Yes or no?
-4. **"Evolutionary":** make it real (versions compete) or drop it?
+3. **Narrow the first paper.** Center it on Claim B and move topic 7 (the service model) out. Yes or no? **Answered by the split, 2026-10-21:** Micro 1 goes first, and topic 7 moves to LeveragedLabs.
+4. **"Evolutionary":** make it real (versions compete) or drop it? Still open. It now belongs to Macro 1.
 5. **Word list:** adopt the table in section 5, or change it?
 
 ## Sources

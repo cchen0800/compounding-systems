@@ -1,68 +1,80 @@
-# compounding-systems: Chris's systems thesis
+# compounding-systems: Chris's systems thesis, as five small papers
 
-The research repo for the paper **"Compounding Systems: Agent First, Software Later."** The idea in one line: build systems that do useful work now and also leave parts behind that make each later change cheaper. The paper tests whether that is true, and when it stops being true.
+The research repo for **"Compounding Systems: Agent First, Software Later."** The idea in one line: build systems that do useful work now and also leave parts behind that make each later change cheaper. The research tests whether that is true, and when it stops being true.
 
 The full proposal is in `proposal/overview.md`. Read it first. Do not edit it.
 
-## The one hard rule
-**Write no simulation code until Chris signs off on steps 1 to 6 below.** The proposal says so, and it is right: code written before the questions are sharp will answer the wrong question. When Chris signs off, write the date here.
+## The papers
+On 2026-10-21 Chris split the thesis into small papers. **Micro** papers study one decision about one system. **Macro** papers study many systems, or one system over years. Each paper has one claim that can fail on its own, and its own folder with a README.
 
-Signed off: _not yet_
-
-## The plan
-Each step writes one file. A step is done when Chris has read it and said so.
-
-| # | Step | Output | Status |
+| Paper | Question | Depends on | Status |
 |---|---|---|---|
-| 1 | **Attack the idea.** Find claims with no support, logic that assumes its own answer, and terms that overlap. | `review/01-critique.md` | draft 2026-10-21; decision 2 answered, 4 open |
-| 2 | **Read what exists.** Compare the idea to domain-driven design, requirements engineering, process mining, evolutionary architecture, organizational learning, program synthesis and software product lines. Say plainly what is new and what is not. | `review/02-prior-work.md` | not started |
-| 3 | **Define the measures.** Turn each fuzzy word (volatility, context quality, reuse, complexity, adaptation cost, value) into something you can count. | `model/03-measures.md` | not started |
-| 4 | **Write the math.** State the equations. Mark every number that needs real-world data before anyone trusts it. | `model/04-equations.md` | not started |
-| 5 | **Set up a fair fight.** Pick the baselines, state the predictions, and list what results would prove the thesis wrong. | `experiments/05-design.md` | not started |
-| 6 | **Design the simulation on paper.** Parts, inputs, outputs, random seeds, and how someone else reruns it and gets the same numbers. | `experiments/06-sim-design.md` | not started |
-| 7 | **Build and run it.** Only after sign-off. | `sim/` | blocked |
-| 8 | **Write the paper.** | `paper/` | later |
+| **Micro 1** `micro/1-when-to-code/` | When should agent work become code? | nothing | next up |
+| **Micro 2** `micro/2-discovery/` | Does discovery with an agent pay for itself? | nothing | not started |
+| **Micro 3** `micro/3-who-builds/` | Can an SME with AI replace part of the dev team? | nothing | not started |
+| **Macro 1** `macro/1-compounding/` | Does each change get cheaper over time? | Micro 1, Micro 2 | waits |
+| **Macro 2** `macro/2-threshold/` | What becomes worth building? | Micro 3, Micro 1 | waits |
+
+**Order:** Micro 1 first. It needs nothing else, it is the most original part, and its math is the cleanest. The macro papers come last, because they assemble the micro results.
+
+**Not a paper:** topic 7 of the proposal, agent-first forward-deployed engineering, is a way to sell a service. It belongs in `~/LeveragedLabs`, built later on the results of Micro 3 and Macro 2.
+
+## The one hard rule
+**Write no simulation code for a paper until Chris signs off on that paper's steps 1 to 6.** Code written before the questions are sharp answers the wrong question. Record each sign-off date in the paper's README.
+
+## The six steps, for every paper
+Each step writes one file in the paper's folder. A step is done when Chris has read it and said so.
+1. **Attack the idea.** Find claims with no support, logic that assumes its own answer, and words that overlap. `01-critique.md`
+2. **Read what exists.** Say plainly what is new and what is not. `02-prior-work.md`
+3. **Define the measures.** Turn each fuzzy word into something you can count. `03-measures.md`
+4. **Write the math.** Mark every number that needs real-world data. `04-equations.md`
+5. **Set up a fair fight.** Pick the rivals, state the predictions, and list what would prove the claim wrong. `05-design.md`
+6. **Design the simulation on paper.** Parts, inputs, outputs, random seeds, and how someone else reruns it. `06-sim-design.md`
+
+Then `sim/` (build and run, after sign-off) and `paper/` (the draft).
+
+The umbrella critique of the whole proposal is `review/01-critique.md`. Each paper's README names the sections that apply to it, so its own step 1 starts from there.
 
 ## What the thesis words mean
-The proposal invents or borrows these terms. Use the plain meaning in every notes file.
-- **Compounding system**: a system where each build leaves reusable parts, so the next build costs less.
-- **Agent first, software later**: an AI agent does the work first from written instructions. Real code comes only after the work is understood.
+Use the plain meaning in every notes file.
+- **Compounding**: the cost of the next change falls over time. This is a *result*, tested in Macro 1, not the name of the method.
+- **Agent first, software later**: the method. An AI agent does the work first from written instructions. Real code comes only after the work is understood.
 - **SME (subject matter expert)**: the person who knows how the work is really done today.
-- **Progressive determinization**: turning an agent's repeated, checked judgment into fixed code, one piece at a time. The `.md` instructions become a `.py` program.
-- **Adaptation cost**: what it costs to change the system when a requirement changes or a new one arrives. The thesis claims the cost of the *next* change falls over time.
-- **Micro and macro**: micro is one task in one run. Macro is the whole set of workflows, the shared data and the architecture.
-- **Known, latent, emergent requirements**: known means someone can say it now. Latent means it is true now but nobody has said it. Emergent means it does not exist yet.
-- **Baseline**: the normal way of building software, which the new method has to beat.
-
-Step 1 may find that some of these terms overlap or mean nothing measurable. If so, fix the list here.
+- **Formalization**: turning an agent's repeated, checked work into fixed code. The `.md` instructions become a `.py` program. The proposal calls this "progressive determinization".
+- **Discovery**: the agent doing real work alongside the SME, before the design is fixed, to find the real requirements.
+- **Cost of change**: what it costs to change the system when a requirement changes or a new one arrives.
+- **Micro and macro**: micro is one decision about one system. Macro is many systems, or one system over years.
+- **Rival (baseline)**: the other way of doing it, which the method has to beat.
 
 ## How to stay honest
 - **Label every claim** as one of three kinds: an established finding (with a source), Chris's hypothesis, or our guess.
 - **Check every citation.** Give author, year, title and a link. Never invent a reference. Mark anything you have not opened as unchecked.
-- **Give both sides the same powers.** The baseline can also reuse code, learn and refactor. If the agent-first side wins only because the baseline is crippled, that is a bug in the setup, not a finding.
-- **Report losses as loudly as wins.** The goal is to find where the idea works, where it breaks, and where plain old software wins.
-- **A simulation shows how the model behaves under its assumptions.** It does not prove anything about real projects. Real proof needs real project data.
-- **Keep built and planned apart.** Chris's own systems (Sherwood Workspace, the work repos with Claude skills, context-capital) can be case examples. Say what exists and what is only planned. No client names, deal data or internal details from Sherwood go in this repo.
+- **Give the rivals the same powers.** They can also reuse code, learn and refactor. If the method wins only because a rival is crippled, that is a bug in the setup, not a finding.
+- **Report losses as loudly as wins.**
+- **A simulation shows how the model behaves under its assumptions.** It does not prove anything about real projects.
+- **Chris is not a typical SME.** He knows the business and he also builds software. Results from his projects show what a technical SME can do. Measure the SME's skill and report it with every case.
+- **Keep built and planned apart.** Chris's own systems can be case examples. Say what exists and what is only planned. No client names, deal data or internal details from Sherwood go in this repo. Counts from his repos are fine; content is not.
 
 ## Writing rules
 - Notes, reviews and plans follow Chris's plain-words rules in `~/.claude/CLAUDE.md`. A smart reader with no background must get each sentence on the first read.
-- The paper draft may use field terms, but it gives the plain meaning first.
+- The paper drafts may use field terms, but each gives the plain meaning first.
 - No em dashes. A hook blocks them.
 
 ## Layout
 ```
-hypotheses.md the live list of claims and what would prove each one wrong
-proposal/     Chris's original proposal (frozen)
-review/       steps 1 and 2: the attack on the idea and the prior work
-model/        steps 3 and 4: the measures and the equations
-experiments/  steps 5 and 6: the fair-fight design and the simulation design
-sim/          step 7: simulation code (blocked until sign-off)
-paper/        step 8: the draft
+proposal/            Chris's original proposal (frozen)
+review/              the umbrella critique of the whole proposal
+shared/              what every paper uses: the cost equation
+micro/1-when-to-code/
+micro/2-discovery/
+micro/3-who-builds/
+macro/1-compounding/
+macro/2-threshold/
 ```
-Folders appear when their step starts. Stack: Markdown now. The simulation will be Python; choose the version and libraries in step 6.
+Stack: Markdown now. The simulations will be Python; each paper chooses its version and libraries in its step 6.
 
 ## Context graph
 
-- **Domain:** self / skills, feeds ventures and recruiting · **Tier:** T2 (building) · **Deploy:** none (research)
+- **Domain:** self / skills, feeds ventures and recruiting · **Tier:** T2 (building) · **Deploy:** none (research) · **GitHub:** `cchen0800/compounding-systems` (private)
 - **Up:** `~/context/identity.md` (Design philosophy, the source of this idea) · **Map:** `~/context/INDEX.md` · **Router:** `~/.claude/CLAUDE.md`
-- **Related:** `~/context-capital` (the "messy context is an asset" idea, built) · `~/LeveragedLabs` (agent-first forward-deployed engineering as a service) · `~/context/recruiting.md` (forward-deployed engineering roles)
+- **Related:** `~/context-capital` (the "messy context is an asset" idea, built) · `~/LeveragedLabs` (where the service version goes) · `~/context/recruiting.md` (forward-deployed engineering roles)
