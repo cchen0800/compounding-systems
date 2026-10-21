@@ -1,0 +1,41 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.secrets
+credentials.json
+token.json
+
+# data
+*.db
+*.sqlite
+*.sqlite3
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# simulation runs (keep the code and the summary tables, not raw run dumps)
+sim/runs/
+
+# latex build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# junk
+.DS_Store
+*.log
