@@ -14,7 +14,7 @@ Each step writes one file. A step is done when Chris has read it and said so.
 
 | # | Step | Output | Status |
 |---|---|---|---|
-| 1 | **Attack the idea.** Find claims with no support, logic that assumes its own answer, and terms that overlap. | `review/01-critique.md` | not started |
+| 1 | **Attack the idea.** Find claims with no support, logic that assumes its own answer, and terms that overlap. | `review/01-critique.md` | draft 2026-10-21; decision 2 answered, 4 open |
 | 2 | **Read what exists.** Compare the idea to domain-driven design, requirements engineering, process mining, evolutionary architecture, organizational learning, program synthesis and software product lines. Say plainly what is new and what is not. | `review/02-prior-work.md` | not started |
 | 3 | **Define the measures.** Turn each fuzzy word (volatility, context quality, reuse, complexity, adaptation cost, value) into something you can count. | `model/03-measures.md` | not started |
 | 4 | **Write the math.** State the equations. Mark every number that needs real-world data before anyone trusts it. | `model/04-equations.md` | not started |
@@ -51,6 +51,7 @@ Step 1 may find that some of these terms overlap or mean nothing measurable. If 
 
 ## Layout
 ```
+hypotheses.md the live list of claims and what would prove each one wrong
 proposal/     Chris's original proposal (frozen)
 review/       steps 1 and 2: the attack on the idea and the prior work
 model/        steps 3 and 4: the measures and the equations
