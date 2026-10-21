@@ -1,7 +1,7 @@
 # Micro 1. When should agent work become code?
 
 **Level:** micro. One step in one workflow.
-**Status:** next up. Step 1 not started.
+**Status:** step 1 not started. Level 5 in `foundation.md`.
 **Depends on:** nothing. **Feeds:** Macro 1, Macro 2.
 
 ## The question
@@ -28,7 +28,7 @@ Each month a step runs $n$ times, and its requirement changes $\lambda$ times.
 The hard part is that nobody knows $\lambda$ or the agent's error rate at the start. Waiting to learn them costs agent fees each month, but it avoids coding a wrong rule. That makes the switch a choice about when to give up the option to change cheaply. (The finance name is a "real option".) Falling AI prices make waiting more attractive, because $a$ drops each year.
 
 ## Points from the umbrella critique
-`review/01-critique.md` sections 1.2 (the rule must make real mistakes), 2.4 (a repeated pattern is not proof of a stable rule), 2.5 (code can drop cases the agent handled), 2.11 (the agent layer has its own upkeep) and 6 (why this paper goes first).
+`review/01-critique.md` sections 1.2 (the rule must make real mistakes), 2.4 (a repeated pattern is not proof of a stable rule), 2.5 (code can drop cases the agent handled) and 2.11 (the agent layer has its own upkeep).
 
 ## Real data it needs
 Logs of agent-run steps: how often each runs, how often a person corrects it, and how often its instructions change. Chris's own repos with Claude skills can give counts. Counts only, no content.

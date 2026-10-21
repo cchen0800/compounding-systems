@@ -1,6 +1,12 @@
 # Compounding Systems: Agent First, Software Later
 
-A research project in five small papers. The big question: when AI agents learn the work from experts first, and code is written only for the parts that are understood, does each later change to the system get cheaper than it would under normal software development?
+A research project in five small papers, anchored on one question:
+
+> How should organizations design and prioritize software systems to maximize cumulative returns when implementation costs are rapidly declining?
+
+The [foundation](foundation.md) sorts every idea onto one of five levels, from the goal down to specific techniques.
+
+The papers started from one hypothesis: when AI agents learn the work from experts first, and code is written only for the parts that are understood, each later change to the system gets cheaper than it would under normal software development.
 
 The answer is not assumed. Each paper tests one claim that can fail on its own.
 
