@@ -24,6 +24,16 @@ Does it say **what we maximize**, **what limits it**, or **how to choose and bui
 ## Compounding is a hypothesis
 There is no proven theory of compounding software yet. There is a promising hypothesis: some design and organizational choices make later work cheaper and more valuable. The research tests that hypothesis. It does not assume it.
 
+## Chris's candidate mechanism (2026-10-21)
+> The objective is maximizing cumulative system returns. The mechanism is increasing productive capacity while reducing the incremental resources required to generate additional value.
+
+- **The first sentence is level 1,** unchanged.
+- **The second sentence is the yardstick for level 3,** not a cause by itself. More capacity at a lower cost per extra unit of value is close to the definition of a higher return. It gives two numbers to track over time: **capacity** (the value the system can produce per month) and **the cost of the next unit of value** (people, AI and upkeep).
+- **With this yardstick, "compounding" means one thing:** the cost of the next unit of value falls as the system grows. Factories call this a learning curve (Wright's law): each time total output doubles, the cost per unit drops by a steady share, about 20% in Wright's 1936 airplane data. The test: do some software systems follow a learning curve, how steep is it, and when do they follow Lehman's reverse curve, where each change costs more?
+- **The causes that bend the curve** (reuse, context, formalization, structured data) are separate level 3 hypotheses.
+
+Status: Chris confirmed this reading on 2026-10-21. Source to check: Wright, T. P. (1936). "Factors affecting the cost of airplanes." *Journal of the Aeronautical Sciences* 3(4). Unchecked.
+
 ## Where the five papers sit
 
 | Paper | Level | Why |
@@ -36,4 +46,4 @@ There is no proven theory of compounding software yet. There is a promising hypo
 
 ## Open points (proposed by Claude, 2026-10-21, waiting on Chris)
 - **Level 2 is a hypothesis too.** "Deciding what to build" is one candidate for the new limit. Others are the cost of a person checking AI output, connecting systems, and upkeep. Phrase level 2 as a question: when code is cheap, which limit binds first?
-- **"Cumulative return" needs a measure.** Over what time span? Counted in today's money, where a dollar in five years is worth less than a dollar now? A team that only builds for the long term can run out of money before it collects. Without a measure, level 1 cannot rank two systems.
+- **"Cumulative return" needs a measure.** Over what time span? Counted in today's money, where a dollar in five years is worth less than a dollar now? A team that only builds for the long term can run out of money before it collects. Without a measure, level 1 cannot rank two systems. **Proposed answer:** `shared/measures.md` section 1.

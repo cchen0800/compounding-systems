@@ -17,7 +17,7 @@ On 2026-10-21 Chris split the thesis into small papers. **Micro** papers study o
 | **Micro 2** `micro/2-discovery/` | Does discovery with an agent pay for itself? | 4 | nothing | not started |
 | **Micro 1** `micro/1-when-to-code/` | When should agent work become code? | 5 | nothing | not started |
 
-**Order:** work from level 1 down. The next step is to define how to measure level 1, the cumulative return, because no paper can rank two systems without it. The earlier plan put Micro 1 first; that came from treating a level 5 technique as the thesis.
+**Order:** work from level 1 down. The measures are drafted in `shared/measures.md` (2026-10-21), waiting on Chris's 4 decisions. After that comes the first look at real data: the learning curve in Chris's own repos. The earlier plan put Micro 1 first; that came from treating a level 5 technique as the thesis.
 
 **Not a paper:** topic 7 of the proposal, agent-first forward-deployed engineering, is a way to sell a service. It belongs in `~/LeveragedLabs`, built later on the results of Micro 3 and Macro 2.
 
@@ -66,7 +66,7 @@ Use the plain meaning in every notes file.
 ```
 proposal/            Chris's original proposal (frozen)
 review/              the umbrella critique of the whole proposal
-shared/              what every paper uses: the cost equation
+shared/              what every paper uses: the cost equation and the measures
 micro/1-when-to-code/
 micro/2-discovery/
 micro/3-who-builds/
