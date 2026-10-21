@@ -81,6 +81,16 @@ Set before any data is pulled, so the data cannot move the goalposts.
 - **Cannot show:** whether agent-first building caused it, because there is no rival build. It also cannot show the result holds for others, because the one builder is a technical SME. And it measures cost only, not value.
 
 ## 9. Data and privacy
+
+**Chris's repos are a weak test (Chris, 2026-10-21).** He learned AI development while building them, so his own learning would swamp anything the systems built up. Use them only to check that the measures work, not as evidence.
+
+**Better sources, under review:**
+- **Public repos built mostly by AI agents ("vibe coded"), Chris's idea.** One builder becomes thousands. AIDev (Li, Zhang and Hassan) holds about 930,000 pull requests written by five coding agents across 116,000 repos, up to August 2025: https://arxiv.org/abs/2602.09185. Commits with an agent's sign-off line find more. Catches: most are small and short-lived, so keep repos with at least 6 months and a few hundred commits, and note that the survivors are the successes. Public repos have no session logs, so effort comes from commit timing only. Their builders learn fast too, so use builders with several repos for the fresh-start test.
+- **Decay signals from git alone.** Eick et al. (2001) found code decay in a telephone switch over 15 years: each change touched more files over time, modules broke down, and faults rose. These signals need no effort estimate, so they are a sturdier first measure on public data. TSE 27(1), 1-12. Status: listing seen.
+- **A controlled agent test.** Give an agent with a fixed model the same sequence of tasks, with and without built-up notes and reusable parts. The model does not learn between sessions, so only the system can. A search on 2026-10-21 found no study that measures this, only vendor blogs.
+- **Older baselines.** Banker and Slaughter (1997) found that batching small maintenance changes into larger releases could cut costs by about 36% at one bank. *Management Science* 43(12). https://doi.org/10.1287/mnsc.43.12.1709. Status: abstract seen.
+
+**Chris's own repos, for the measure check only:**
 - **Repos:** CRM-2.5 (634 commits, March to September 2026), sw_crm_3.0 (1,197 commits, May to August), CRM_SelfService (123, March to September), LeveragedLabs (105, May to October).
 - **Left out:** deepseek-harness. Its 13,147 commits in ten weeks look automated. Check before using it.
 - **Sherwood repos:** the agent reads commit messages and session logs on this laptop only. Only counts and labels go into this repo. No messages, code or deal details.
